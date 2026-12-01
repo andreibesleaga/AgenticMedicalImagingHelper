@@ -13,6 +13,10 @@ updates:
         dependency-type: development
     labels:
       - dependencies
+    ignore:
+      # TypeScript 7 is not taken by a bot update (also not inside a group): a move to it is planned work.
+      - dependency-name: typescript
+        versions: [">=7.0.0"]
 
   - package-ecosystem: github-actions
     directory: "/"
