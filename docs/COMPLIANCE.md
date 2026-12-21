@@ -8,7 +8,7 @@
 
 ## 0. Scope statement
 
-**AgenticMedicalImagingHelper is a research and educational reference implementation.** It accompanies a peer-reviewed conference paper (SIME 2026) and a forthcoming book, and exists to demonstrate an architecture — not to be used on patients.
+**AgenticMedicalImagingHelper is a research and educational reference implementation.** It accompanies a peer-reviewed conference paper (SIME 2026) and a book (Wiley, First Edition), and exists to demonstrate an architecture — not to be used on patients.
 
 - **Not a medical device.** The project is not a medical device under Regulation (EU) 2017/745 (MDR), nor Software as a Medical Device (SaMD) under FDA or MHRA frameworks. No CE mark, no 510(k)/De Novo, no UKCA mark, no notified-body involvement.
 - **Not placed on the market and not put into service.** It is published as GPL-3.0 source code for study and replication. It is not offered as a product, a service, or a hosted system, and it is not supplied in the course of a commercial activity.
