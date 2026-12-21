@@ -24,7 +24,7 @@ opinion and does not assert that no earlier work exists.
 | Date | Disclosure | Identifier |
 | --- | --- | --- |
 | 2026-02-26 | First public commit of the repository | commit `f104a54` / `8336ad1` |
-| 2026 | First version of the program presented as chapter companion code in the Wiley book *Agentic AI Architectures* by Andrei Besleaga (First Edition) | book and its companion material |
+| 2026 | First version of the program presented as chapter companion code in the Wiley book *Agentic AI Architectures* by Andrei Besleaga (First Edition: e-book and companion code public in 2026, print 2027) | book and its companion material |
 | 2026-09-09 | Preprint of the SIME 2026 paper | DOI [10.5281/zenodo.20762929](https://doi.org/10.5281/zenodo.20762929) |
 | 2026-09-10 | Release described in the paper | tag `v1.1.0` |
 | 2026-09 | IEEE SIME 2026, paper #154 (accepted; to be presented 2–4 November 2026) | conference proceedings |
