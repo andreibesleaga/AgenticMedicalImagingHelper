@@ -31,7 +31,7 @@
 | Is the system **placed on the EU market** or **put into service**? | **No** — distributed as open source for personal / research use. Article 2 obligations attach only on commercial deployment.                                                                                                                                                                                                        |
 | Are the foundation-model provider's obligations inherited?         | **Partially.** The project uses Google `gemini-2.5-pro`. The provider carries the GPAI obligations of Article 51 ff.; the project carries the _deployer_ obligations of Article 26 only if/when deployed commercially.                                                                                                              |
 
-**Practical implication.** Today the project owes (a) honesty about its educational scope, (b) the transparency obligations of Article 13, and (c) defensible engineering hygiene. The matrices below show how the existing code already meets those, and what extra would be needed for an Annex III deployment.
+**Practical implication.** Today the project owes (a) honesty about its educational scope, (b) the transparency obligations of Article 50, and (c) defensible engineering hygiene. The matrices below show how the existing code already meets those, and what extra would be needed for an Annex III deployment.
 
 **Addendum (2026-09-08) — second model provider.** The rows above were written when Google was the only provider. Two things have changed and are recorded here additively rather than by rewriting them:
 
