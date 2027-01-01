@@ -15,7 +15,7 @@
 #
 # Env:
 #   DEMO_PROVIDER   openrouter (default) | google
-#   DEMO_MODEL      model id (default google/gemini-2.5-flash; "google/" is
+#   DEMO_MODEL      model id (default google/gemini-3.8-flash; "google/" is
 #                   stripped automatically when DEMO_PROVIDER=google)
 #   DEMO_REVIEWER   --reviewer attestation name (default "Demo Presenter")
 #   DEMO_PAUSE=1    pause for Enter between sections (default: no pauses)
@@ -138,7 +138,7 @@ if [[ -f .env ]]; then
 fi
 
 DEMO_PROVIDER="${DEMO_PROVIDER:-openrouter}"
-DEMO_MODEL="${DEMO_MODEL:-google/gemini-2.5-flash}"
+DEMO_MODEL="${DEMO_MODEL:-google/gemini-3.8-flash}"
 DEMO_REVIEWER="${DEMO_REVIEWER:-Demo Presenter}"
 
 export AI_PROVIDER="$DEMO_PROVIDER"
@@ -147,7 +147,7 @@ case "$AI_PROVIDER" in
     export OPENROUTER_MODEL="$DEMO_MODEL"
     ;;
   google)
-    # GEMINI_MODEL takes a bare model id ("gemini-2.5-flash"), not the
+    # GEMINI_MODEL takes a bare model id ("gemini-3.8-flash"), not the
     # OpenRouter-style "vendor/model" id — strip a leading "google/" if present.
     export GEMINI_MODEL="${DEMO_MODEL#google/}"
     ;;

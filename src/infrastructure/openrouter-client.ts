@@ -42,8 +42,8 @@ import { resolvePolicy } from "./image-policy.js";
 import type { CostMeter, TokenUsage } from "./cost-meter.js";
 
 export const OPENROUTER_ENDPOINT = "https://openrouter.ai/api/v1/chat/completions";
-/** Same model family as the Google default, routed through OpenRouter. */
-export const DEFAULT_OPENROUTER_MODEL = "google/gemini-2.5-flash";
+/** Same model as the Google default, routed through OpenRouter. */
+export const DEFAULT_OPENROUTER_MODEL = "google/gemini-3.8-flash";
 /** Attribution headers OpenRouter uses for app rankings; non-secret. */
 export const OPENROUTER_REFERER = "https://github.com/andreibesleaga/AgenticMedicalImagingHelper";
 export const OPENROUTER_TITLE = "AgenticMedicalImagingHelper";

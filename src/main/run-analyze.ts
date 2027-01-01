@@ -167,8 +167,9 @@ export async function runAnalyze(
   const localBaseUrl = process.env.LOCAL_LLM_BASE_URL ?? DEFAULT_LOCAL_BASE_URL;
   // Google limits the 2.5 models to projects that already used them (checked
   // 2026-09-29), so the direct-Google default is the GA gemini-3.8-flash. The
-  // OpenRouter default stays google/gemini-2.5-flash, which OpenRouter still
-  // serves and which the SIME 2026 experiments and the demo name explicitly.
+  // OpenRouter default is the same model: google/gemini-2.5-flash was no longer
+  // in OpenRouter's list on 2027-01-01. The SIME 2026 experiments name their
+  // model explicitly and keep it.
   const apiAIModel =
     provider === "openrouter"
       ? (process.env.OPENROUTER_MODEL ?? DEFAULT_OPENROUTER_MODEL)

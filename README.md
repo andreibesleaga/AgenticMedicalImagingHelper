@@ -76,7 +76,7 @@ The experiment scripts, selection manifests and result logs used for the paper l
 - **Context integration** — reads `.txt` files alongside images for additional clinical context
 - **Research grounding** — Gemini built-in Google Search for literature citations
 - **Structured reports** — per-image JSON + per-series Markdown + combined evolution report
-- **Providers** — default **Google Gemini** (`gemini-3.8-flash`; Google limits the 2.5 models to projects that already used them, so new keys cannot call `gemini-2.5-flash` directly). Optional **OpenRouter** second provider via `AI_PROVIDER=openrouter` + `OPENROUTER_API_KEY` + `OPENROUTER_MODEL` (default `google/gemini-2.5-flash`), which runs the unchanged pipeline on any vision-capable OpenRouter model. Note: the OpenRouter path has **no Google Search grounding**. See [ADR-006](./docs/architecture/decisions/ADR-006-openrouter-second-provider.md). Optional **local** provider (`AI_PROVIDER=local`): a model served on this machine by Ollama, vLLM or llama.cpp through an OpenAI-compatible endpoint, default `medgemma1.5:4b`, no key and no API cost — see [LOCAL-INFERENCE.md](docs/architecture/LOCAL-INFERENCE.md).
+- **Providers** — default **Google Gemini** (`gemini-3.8-flash`; Google limits the 2.5 models to projects that already used them, so new keys cannot call `gemini-2.5-flash` directly). Optional **OpenRouter** second provider via `AI_PROVIDER=openrouter` + `OPENROUTER_API_KEY` + `OPENROUTER_MODEL` (default `google/gemini-3.8-flash`), which runs the unchanged pipeline on any vision-capable OpenRouter model. Note: the OpenRouter path has **no Google Search grounding**. See [ADR-006](./docs/architecture/decisions/ADR-006-openrouter-second-provider.md). Optional **local** provider (`AI_PROVIDER=local`): a model served on this machine by Ollama, vLLM or llama.cpp through an OpenAI-compatible endpoint, default `medgemma1.5:4b`, no key and no API cost — see [LOCAL-INFERENCE.md](docs/architecture/LOCAL-INFERENCE.md).
 
 ## Input Structure
 
@@ -246,7 +246,7 @@ does an unexpected error (99) raised after the run has started.
 | `GEMINI_MODEL`       | No                                | Gemini model id (default `gemini-3.8-flash`)                                                                                                                                   |
 | `AI_PROVIDER`        | No                                | `google` (default), `openrouter`, or `local` (a model served on this machine through an OpenAI-compatible endpoint: Ollama, vLLM, llama.cpp)                                      |
 | `OPENROUTER_API_KEY` | Yes when `AI_PROVIDER=openrouter` | OpenRouter API key                                                                                                                                                             |
-| `OPENROUTER_MODEL`   | No                                | OpenRouter model id (default `google/gemini-2.5-flash`); any vision-capable model works                                                                                        |
+| `OPENROUTER_MODEL`   | No                                | OpenRouter model id (default `google/gemini-3.8-flash`); any vision-capable model works                                                                                        |
 | `LOCAL_LLM_BASE_URL` | No                                | Base URL of the local OpenAI-compatible server (default `http://127.0.0.1:11434/v1`, Ollama); see [LOCAL-INFERENCE.md](docs/architecture/LOCAL-INFERENCE.md)                   |
 | `LOCAL_LLM_MODEL`    | No                                | Local model id (default `medgemma1.5:4b`); zero pricing, so `--max-cost-usd` never trips                                                                                       |
 | `LOCAL_LLM_API_KEY`  | No                                | Sent as a bearer token only when set (servers started with an API key)                                                                                                         |
@@ -268,7 +268,7 @@ npm run test:coverage
 
 # Run the opt-in live test against the real Gemini API (real network)
 # Requires GOOGLE_API_KEY (or GEMINI_API_KEY) exported in your environment.
-# Defaults GEMINI_MODEL=gemini-2.5-flash (free-tier quota); override if needed.
+# Defaults GEMINI_MODEL=gemini-3.8-flash (free-tier quota); override if needed.
 GOOGLE_API_KEY=... npm run test:live
 
 # Type check

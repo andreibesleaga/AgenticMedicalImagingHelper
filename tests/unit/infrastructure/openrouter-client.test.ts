@@ -197,7 +197,7 @@ describe("createOpenRouterClient — request shape", () => {
     expect(parts).toHaveLength(1);
     expect(parts[0]!.type).toBe("text");
     expect(String(parts[0]!.text)).toContain("Patient has COPD");
-    expect(calls[0]!.body.model).toBe("google/gemini-2.5-flash");
+    expect(calls[0]!.body.model).toBe("google/gemini-3.8-flash");
   });
 
   it("maps array-form requests and rejects unsupported part kinds", () => {
