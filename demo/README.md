@@ -77,13 +77,13 @@ Optional environment variables:
 | Variable | Default | Meaning |
 | --- | --- | --- |
 | `DEMO_PROVIDER` | `openrouter` | `openrouter` or `google` |
-| `DEMO_MODEL` | `google/gemini-2.5-flash` | model id (the `google/` prefix is stripped automatically when `DEMO_PROVIDER=google`) |
+| `DEMO_MODEL` | `google/gemini-3.8-flash` | model id (the `google/` prefix is stripped automatically when `DEMO_PROVIDER=google`) |
 | `DEMO_REVIEWER` | `Demo Presenter` | `--reviewer` human-oversight attestation recorded in the manifest |
 | `DEMO_PAUSE` | unset (no pauses) | set to `1` to pause for Enter between sections — useful when screen-recording |
 
 ```bash
 # Google direct instead of OpenRouter
-DEMO_PROVIDER=google DEMO_MODEL=gemini-2.5-flash npm run demo
+DEMO_PROVIDER=google DEMO_MODEL=gemini-3.8-flash npm run demo
 
 # paced for a screen recording
 DEMO_PAUSE=1 npm run demo

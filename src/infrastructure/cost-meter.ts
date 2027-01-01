@@ -51,17 +51,17 @@ function envNumber(name: string, fallback: number): number {
 /**
  * Published standard-tier Gemini prices (USD per 1M tokens, prompts ≤ 200k
  * tokens), as listed on https://ai.google.dev/gemini-api/docs/pricing
- * (2.5 and 3.1-pro/3.5-flash rows: page of 2026-09-04; 3.8-flash and the
- * flash-lite rows: page of 2026-09-24, re-read 2026-09-29). Output prices
- * include thinking tokens. `gemini-3.8-flash` is priced at its introductory
- * rate, valid until 2026-12-31 (then 1.50 / 7.50); re-check before relying on it.
+ * (2.5 and 3.1-pro/3.5-flash rows: page of 2026-09-04; flash-lite rows: page of
+ * 2026-09-24, re-read 2026-09-29; 3.8-flash row: page of 2027-01-01, the rate
+ * after its introductory price ended on 2026-12-31). Output prices include
+ * thinking tokens. Re-check before relying on them.
  */
 export const GEMINI_PRICE_TABLE: Readonly<Record<string, GeminiPricing>> = {
   "gemini-2.5-flash": { inputUsdPerMillion: 0.3, outputUsdPerMillion: 2.5 },
   "gemini-2.5-pro": { inputUsdPerMillion: 1.25, outputUsdPerMillion: 10 },
   "gemini-3.1-pro-preview": { inputUsdPerMillion: 2, outputUsdPerMillion: 12 },
   "gemini-3.5-flash": { inputUsdPerMillion: 1.5, outputUsdPerMillion: 9 },
-  "gemini-3.8-flash": { inputUsdPerMillion: 0.75, outputUsdPerMillion: 3.75 },
+  "gemini-3.8-flash": { inputUsdPerMillion: 1.5, outputUsdPerMillion: 7.5 },
   "gemini-3.5-flash-lite": { inputUsdPerMillion: 0.3, outputUsdPerMillion: 2.5 },
   "gemini-3.1-flash-lite": { inputUsdPerMillion: 0.25, outputUsdPerMillion: 1.5 },
 };

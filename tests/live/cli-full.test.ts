@@ -6,7 +6,7 @@
  *
  * Requirements:
  *   - GOOGLE_API_KEY (or GEMINI_API_KEY) exported in the environment
- *   - Optional: GEMINI_MODEL (defaults to gemini-2.5-flash)
+ *   - Optional: GEMINI_MODEL (defaults to gemini-3.8-flash)
  *   - tsx available in node_modules/.bin (declared in package.json)
  *   - Network connectivity to generativelanguage.googleapis.com
  *
@@ -49,7 +49,7 @@ function runCli(args: string[], timeoutMs: number): Promise<SpawnResult> {
     // wins.
     const childEnv = {
       ...process.env,
-      GEMINI_MODEL: process.env.GEMINI_MODEL ?? "gemini-2.5-flash",
+      GEMINI_MODEL: process.env.GEMINI_MODEL ?? "gemini-3.8-flash",
     };
     const child = spawn(tsx, [entry, ...args], {
       cwd: PROJECT_ROOT,

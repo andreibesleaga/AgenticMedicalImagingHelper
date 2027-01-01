@@ -252,14 +252,14 @@ describe("formatUsd", () => {
   });
 });
 
-describe("current Gemini prices and the direct-Google default (checked 2026-09-29)", () => {
+describe("current Gemini prices and the direct-Google default (checked 2027-01-01)", () => {
   it("defaults to the GA gemini-3.8-flash, which new Google projects can call", async () => {
     const { DEFAULT_GEMINI_MODEL, defaultGeminiPricing: pricing } =
       await import("../../../src/infrastructure/cost-meter.js");
     expect(DEFAULT_GEMINI_MODEL).toBe("gemini-3.8-flash");
     expect(pricing("gemini-3.8-flash")).toEqual({
-      inputUsdPerMillion: 0.75,
-      outputUsdPerMillion: 3.75,
+      inputUsdPerMillion: 1.5,
+      outputUsdPerMillion: 7.5,
     });
     expect(pricing("gemini-3.1-flash-lite")).toEqual({
       inputUsdPerMillion: 0.25,

@@ -251,12 +251,12 @@ describe("prepareImageForGemini", () => {
     process.env.AI_PROVIDER = "openrouter";
     delete process.env.OPENROUTER_MODEL;
     const viaOpenRouter = await prepareImage(file("small.png"));
-    expect(viaOpenRouter.record.targetDim).toBe(1536); // google/gemini-2.5-flash
+    expect(viaOpenRouter.record.targetDim).toBe(1536); // google/gemini-3.8-flash
 
     process.env.AI_PROVIDER = "google";
     delete process.env.GEMINI_MODEL;
     const viaGoogle = await prepareImage(file("small.png"));
-    expect(viaGoogle.record.targetDim).toBe(1536); // gemini-2.5-flash
+    expect(viaGoogle.record.targetDim).toBe(1536); // gemini-3.8-flash
   });
 
   it("accepts an explicit policy", async () => {

@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- Fixed: the default OpenRouter model, also in the demo, is `google/gemini-3.8-flash`. OpenRouter no longer lists the earlier default, `google/gemini-2.5-flash` (checked 2027-01-01). Set `OPENROUTER_MODEL` to choose another.
+- Fixed: cost estimates and the cost cap use the current `gemini-3.8-flash` price, USD 1.50 input and 7.50 output per million tokens. The introductory price ended on 2026-12-31.
 - Docs: the README and the project page name the book in full: *Agentic AI Architectures: Multi-Agent System Patterns with TypeScript* by Andrei N. Besleaga (Wiley, First Edition), with its website.
 
 ## [1.2.0] - 2026-10-31
